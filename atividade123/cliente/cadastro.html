@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>CADASTRO</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body {
+                min-height: 100vh;
+                margin: 0;
+                padding: 0;
+                font-family: 'Segoe UI', Arial, sans-serif;
+                background: url('https://endomarketing.tv/wp-content/uploads/2016/01/endomarketing-progic-o-preco-do-engajamento-da-equipe-712x350.gif') no-repeat center center fixed;
+                background-size: cover;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .card {
+                background: #fff;
+                border-radius: 16px;
+                box-shadow: 0 8px 32px rgba(25, 118, 210, 0.10);
+                padding: 2.5rem 2rem 2rem 2rem;
+                max-width: 420px;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .card img {
+                width: 120px;
+                margin-bottom: 1.2rem;
+                border-radius: 50%;
+                box-shadow: 0 2px 12px rgba(25, 118, 210, 0.10);
+            }
+            h2 {
+                color: #1976d2;
+                margin-bottom: 1.5rem;
+                font-weight: 600;
+                letter-spacing: 1px;
+                text-align: center;
+            }
+            label {
+                display: block;
+                margin-bottom: 0.3rem;
+                color: #1976d2;
+                font-weight: 500;
+            }
+            input, select, textarea {
+                width: 100%;
+                padding: 0.7rem;
+                margin-bottom: 1.1rem;
+                border: 1px solid #b0bec5;
+                border-radius: 8px;
+                font-size: 1rem;
+                background: #f9fbfd;
+                transition: border 0.2s;
+            }
+            input:focus, select:focus, textarea:focus {
+                border: 1.5px solid #1976d2;
+                outline: none;
+                background: #fff;
+            }
+            button {
+                width: 100%;
+                padding: 0.9rem;
+                background: linear-gradient(90deg, #1976d2 60%, #43a047 100%);
+                color: #fff;
+                border: none;
+                border-radius: 8px;
+                font-size: 1.1rem;
+                font-weight: bold;
+                letter-spacing: 1px;
+                cursor: pointer;
+                box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
+                transition: background 0.2s;
+            }
+            button:hover {
+                background: linear-gradient(90deg, #43a047 60%, #1976d2 100%);
+            }
+            @media (max-width: 500px) {
+                .card {
+                    padding: 1.2rem 0.5rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <img src="https://www.ecientificocultural.com/GIFs/bem_vindo.gif" alt="Bem-vindo">
+            <h2>Cadastro</h2>
+            <form action="processa.php" method="post">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="sobrenome">Sobrenome</label>
+                <input type="text" id="sobrenome" name="sobrenome" required>
+
+                <label for="sexo">Sexo</label>
+                <select id="sexo" name="sexo" required>
+                    <option value="">Selecione</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="outro">Outro</option>
+                </select>
+
+                <label for="cpf">CPF</label>
+                <input type="number" id="cpf" name="cpf" required>
+
+                <label for="telefone">Telefone (92)</label>
+                <input type="tel" id="telefone" name="telefone" required>
+
+                <label for="endereco">Endereço</label>
+                <input type="text" id="endereco" name="endereco" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="cep">CEP</label>
+                <input type="number" id="cep" name="cep" required>
+
+                <label for="situacao">Situação</label>
+                <select id="situacao" name="situacao" required>
+                    <option value="">Selecione</option>
+                    <option value="ativo">Ativo</option>
+                    <option value="inativo">Inativo</option>
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+               
+                <button type="submit">Cadastrar</button><br><br>
+                <button type="button" onclick="window.location.href='../index.html'">voltar</button><br>
+            </form>
+        </div>
+    </body>
+</html>
